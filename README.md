@@ -23,11 +23,19 @@ solving real-world problems through technology.
 - Continuously learning and improving my technical skills
 - Open to internship and collaborative opportunities
 
-## Areas of Interest
+## Technical Skills
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,java" />
+</p>
+
+### Areas of Interest
 
 - Software Engineering
 - Artificial Intelligence & Machine Learning
-- Backend & Full-Stack Development
+- Backend Development
 - Cloud Computing & DevOps
 - Data Structures & Algorithms
 - System Design
